@@ -31,7 +31,7 @@ My contribution to StegaVault focused on:
 
 📄 Research Paper
 
-The published research paper is available in this repository, subject to the publisher's sharing permissions.
+The published research paper is available in this repository.
 
 🎓 Skills Demonstrated
 
